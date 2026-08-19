@@ -1,6 +1,10 @@
+
+
 # Lego MoveHub Remote
 
 This project is designed to be a remote control for the Lego Boost MoveHub as well as an exploration of the Boost/Powered Up platform.
+
+The server listens on port 8080 by default.
 
 ## Credit and Reference
 
